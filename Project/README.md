@@ -97,7 +97,6 @@
 
 **Demo images showing how the system works**
 
-    Click: https://github.com/HRHBK/IST603_Project.git to have a good  view of the images in this file directly using github. Each image have a description of what it is showing.
 
       ![Launched the program](image-0.png)
       ![Logged in as a Landlord](image-1.png)
@@ -129,7 +128,7 @@
       ![Logged in as a landlord and changed the caretaker](image-27.png)
       
 
-
+**Click: https://github.com/HRHBK/IST603_Project.git to go to the project repository on github.**
 
 **Merry Christmas and Happy New Year to you Sir.**
       
