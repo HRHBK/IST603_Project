@@ -97,34 +97,89 @@
 
 
     Demo images on how the program works and descriptions for each image.
-
+  
+      Launched the program
       ![Launched the program](images/image-0.png)
+
+      Logged in as a Landlord
       ![Logged in as a Landlord](images/image-1.png)
+
+      Tried addinng a tenant to an occupied room
       ![Tried addinng a tenant to an occupied room](images/image-2.png)
+
+      Added a tenant
       ![Added a tenant](images/image-3.png)
+
+      Viewed all tenants
       ![Viewed all tenants](images/image-4.png)
+
+      Tenants with unpaid bills
       ![Tenants with unpaid bills](images/image-5.png)
+
+      Tenants who have paid their bills
       ![Tenants who have paid their bills](images/image-6.png)
+
+      Bill total
       ![Bill total](images/image-7.png)
+
+      Bills for November
       ![Bills for November](images/image-8.png)
+
+      Bill for September
       ![Bill for September](images/image-9.png)
+
+      Searching tenant by name
       ![Searching tenant by name](images/image-10.png)
+
+      Viewed a tenant's bill
       ![Viewed a tenant's bill](images/image-11.png)
+
+      Added light bill for a tenant
       ![Added light bill for a tenant](images/image-12.png)
+
+      Viewed bill detail for the ternant who just got billed
       ![Viewed bill detail for the ternant who just got billed](images/image-13.png)
+
+      Added water bill for a tenant
       ![Added water bill for a tenant](images/image-14.png)
+
+      Viewed bill detail for the tenant who jsut got billed
       ![Viewed bill detail for the tenant who jsut got billed](images/image-15.png)
+
+      recorded the payment of a single bill
       ![recorded the payment of a single bill](images/image-16.png)
+
+      Viewed tenant's Bill details after recording their payment
       ![Viewed tenant's Bill details after recording their payment](images/image-17.png)
+
+      Recorded the payment of all bills for a tenant
       ![Recorded the payment of all bills for a tenant](images/image-18.png)
+
+      Viewed bill details for the recentlty added bill
       ![Viewed bill details for the recentlty added bill](images/image-19.png)
+
+      Logged out of the Landlord's menu
       ![Logged out of the Landlord's menu](images/image-20.png)
+
+      Logged in as a Caretaker
       ![Logged in as a Caretaker](images/image-21.png)
+
+      Logged in as a tenant
       ![Logged in as a tenant](images/image-22.png)
+
+      Viewing bills as a tenant
       ![Viewing bills as a tenant](images/image-23.png)
+
+      Viewing payment history as a tenant
       ![Viewing payment history as a tenant](images/image-24.png)
+
+      Logged in as a caretaker and tried removing a tenant who still owes bills
       ![Logged in as a caretaker and tried removing a tenant who still owes bills](images/image-25.png)
+
+      Removed a tenant
       ![Removed a tenant](images/image-26.png)
+
+      Logged in as a landlord and changed the caretaker
       ![Logged in as a landlord and changed the caretaker](images/image-27.png)
       
 
